@@ -44,6 +44,12 @@ git clone https://github.com/BearCZ55/BlockCraft.git
 
 This project is open-source. See the "LICENSE" file for details.
 
+## 📸 Screenshots
+
+![BlockCraft Screenshot 1](Screenshot_2026-12-02-21-37-08-041_com.android.chrome.jpg)
+
+![BlockCraft Screenshot 2](Screenshot_2026-12-02-21-37-43-667_com.android.chrome.jpg)
+
 👨‍💻 Creator
 
 Created by "BearCZ55" (https://github.com/BearCZ55).
