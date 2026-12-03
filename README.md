@@ -8,6 +8,12 @@ Build, explore, experiment, and create your own blocky world. No launcher or ins
 
 BlockCraft is a browser-based sandbox game inspired by Minecraft. It brings block-building gameplay directly to your browser.
 
+🏗️ Development 
+
+-Game is still in development 
+-You may find some bugs
+-Multiplayer is still underdevelopment 
+
 ✨ Features
 
 - 🌍 Explore a block-based world
